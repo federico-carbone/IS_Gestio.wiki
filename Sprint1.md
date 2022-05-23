@@ -82,6 +82,7 @@ Il cliente è stato informato tramite l'ausilio di demo riguardo lo stato attual
 La durata del meeting è stata di circa un'ora.
 
 # Product backlog refinement
+Abbiamo modificato alcune user story in modo da garantire al nostro utente funzionalità migliorate anche se non inserite nei backlog precedenti.
 
 # Sprint retrospective
 
