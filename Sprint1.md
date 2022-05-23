@@ -17,7 +17,7 @@ Di seguito un breve riassunto dei daily scrum:
 
 Sprint duration: 09/05/2022 - 23/05/2022
 
-[Tabella Sprint Backlog](https://docs.google.com/spreadsheets/d/13QwaoxpISRZtgM4K32cKB_NIbyA4jU7FUulbTSoJhhk/edit?usp=sharing)
+[Tabella Sprint Backlog](https://github.com/fedebone00/IS_Gestio/wiki/Sprint-Backlog)
 
 ID | User story | Hours expected | Hours used
 -- | -- | -- | --
