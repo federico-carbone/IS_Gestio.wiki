@@ -30,7 +30,7 @@ ID | User story | Hours expected | Hours used
 7 | Come utente voglio poter prenotare la consumazione direttamente dal sistema GESTIO senza dover contattare personalmente il servizio mensa | 15 | 8
 8 | Io, come utente, voglio recuperare/reimpostare la password d’accesso al sistema per poter nuovamente effettuare l’accesso a GESTIO | 15 | 10
 
-
+## Burn Down Chart
 
 ![BurnDownChart](https://i.imgur.com/2n2mHRA.png)
 
