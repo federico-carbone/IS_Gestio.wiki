@@ -1,0 +1,49 @@
+
+# Goal
+L'obbiettivo è sviluppare circa il 50% delle funzionalità previste ( log-in, log-out, aggiunta dipendenti, rimozione dipendenti etc.) 
+
+# Sprint planning
+
+![BurnDownChart](https://i.imgur.com/2n2mHRA.png)
+
+
+# Test cases
+
+[Link a Google Spreadsheet](https://docs.google.com/spreadsheets/d/1-qxZWnlyzTibLQxTnWPV0VYEotBFqA31OYwoX2Vb8z4/edit?usp=sharing) 
+
+Number | Description | Test case data | Preconditions | Dependencies | Expected result | Actual result | Notes
+-- | -- | -- | -- | -- | -- | -- | --
+1 | Login con utente non registrato | Invia una richiesta POST a /api/v1/login con campi email e password | utente non registrato |   | errore |   |  
+2 | Login con utente registrato | Invia una richiesta POST a /api/v1/login con campi email e password | utente registrato e password corretta |   | login corretto |   |  
+3 | Login con credenziali errate | Invia una richiesta POST a /api/v1/login con campi email e password errati | utente registrato e password errata |   | errore |   |  
+4 | Sign up con email | Invia una richiesta POST a /api/v1/users con campi email e nuova password | email non già registrata |   | sign up corretto |   |  
+5 | Sign up con email già registrata | Invia una richiesta POST a /api/v1/users con campi email e nuova password | email già registrata |   | errore |   |  
+6 | Timbratura in entrata/uscita | Invia una richiesta POST a /api/v1/timbratura con campi tipo, data,ora,smartworking e id | utente loggato |   | timbratura corretta |   |  
+7 | Modifica timbratura | Invia una richiesta PATCH a /api/v1/timbratura con campi da modificare | utente loggato e role AA |   | Modifica timbratura corretta |   |  
+8 | Cancellazione timbratura | Invia una richiesta DELETE a /api/v1/timbratura con campo id | utente loggato e role AA |   | Cancellazione timbratura corretta |   |  
+9 | Lista tutti i dipendenti | Invia una richiesta GET a /api/v1/dipendente | utente loggato |   | Lista dei dipendenti |   |  
+10 | Aggiungi dipendenti | Invia una richiesta POST a /api/v1/dipendente con campi email, nome,cognome e livello | utente loggato e role AA |   | Aggiunta di un dipendente |   |  
+11 | Modifica anagrafica dipendente | Invia una richiesta PATCH a /api/v1/dipendente/:id con i campi che si vogliono modificare | utente loggato e role AA |   | Modifica dell'anagrafica dipendente |   |  
+12 | Inserimento id sbagliato per modifica dipendente anagrafica | Invia una richiesta PATCH a /api/v1/dipendente/:id con i campi che si vogliono modificare ma id sbagliato | utente loggato ma id sbagliata |   | Errore |   |  
+13 | Lista tutte le ferie prese | Invia una richiesta GET a /api/V1/ferie | utente loggato |   | Lista delle ferie |   |  
+14 | Richiedi ferie | Invia una richiesta POST a /api/v1/ferie con i campi dataInizio, dataFine,id e motivazione | utente loggato |   | Richiesta mandata correttamente |   |  
+15 | Richiedi ferie con i campi sbagliati o vuoti | Invia una richiesta POST a /api/v1/ferie con i campi sbagliati | utente loggato ma i campi sbagliati |   | Errore mentre si prenotava |   |  
+16 | Rimuovi delle ferie non esistenti | Invia una richiesta DELETE a /api/v1/timbratura con campi giusti ma ad un id non esistente | utente loggato ma id non esistente |   | Errore nella cancellazione dell'id |   |  
+17 | Richiedi permesso di malattia | Invia una richiesta POST a /api/v1/malattia con i campi dataInizio e dataFine. Inoltre upload del certificato medico | utente loggato |   | Richiesta andata a buon fine, upload riuscito |   |  
+18 | Modifica un permesso di malattia di un utente che non l'ha richiesto | Invia una richiesta PATCH a /api/v1/malattia con tutti i campi riempiti | Utente loggato e id sbagliato |   | errore, id non ha richiesto il permesso |   |  
+19 | Visiona il menu del giorno | Invia una richiesta GET a /api/v1/menu | Utente loggato, visiona il campo menu |   | Lista del menu giornaliero |   |  
+20 | Il servizio esterno mensa carica un menu due volte nella stessa data | Invia una richiesta POST a /api/v1/menu con i campi giusti tranne "data" | Il campo data è rindondante |   | Errore, un menu esiste già in questa data |   |  
+21 | Rimozione di un menu per id | Invia una richiesta DELETE a /api/v1/menu contente l'id del menu | l'id del menu è valido |   | messaggio: menu eliminato |   |  
+22 | Utente non prenota il posto mensa | L'utente di default non ha la prenotazione in mensa | Il valore di prenotazione è impostato a false |   | nessuna prenotazione |   |  
+23 | Utente ha prenotato il posto mensa ma decide di rinunciare | Invia una richiesta PATCH a /api/v1/prenotamensa/:id con il campo prenotazione cambiato | utente loggato |   | messaggio:success |   |  
+24 | Utente ha dimenticato le credenziali di accesso ma immette la email errata e non esistente | Invia una richiesta POST a /api/v1/recuperocredenziali con il campo email errato | Utente non ricorda la password |   | Nessun utente trovato con questa email |   |  
+25 | Utente ha dimenticato le credenziali di accesso, riceve la email di modifica password ma recupera il link troppo tardi (10 min) | Invia una richiesta POST /api/v1/recupercredenziali?t="TOKEN" ma il token ormai è scaduto | Utente ha provato a cliccare il link per cambiare la password |   | Errore: token scaduto |   |  
+26 | AA prova ad aggiungere un nuovo dipendente ma usando una email già esistente | Invia una richiesta POST a /api/v1/users con campi email e nuova password | Utente loggato e role AA. Email già esistente |   |   |   |  
+
+
+
+# Sprint review
+
+# Product backlog refinement
+
+# Sprint retrospective
