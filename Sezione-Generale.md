@@ -8,6 +8,9 @@ Per questo progetto abbiamo deciso di creare una repository condivisa su GitHub 
 Riguardo la strategia di branching, inizialmente, abbiamo diviso equamente il lavoro sviluppando integralmente quanto stabilito. Verso la conclusione dello sprint #1 ci siamo accorti che una strategia di branching sviluppata intorno alla singola funzionalità sarebbe stata una soluzione migliore. Per lo sprint #2 proseguiremo quindi utilizzando dei branches per singola funzionalità sia lato frontend che lato backend.
 
 # Product Backlog
+Total velocity = 42<br/>
+Approssimiamo a 5 ore ogni punto velocity  <br/>
+quindi un estimate time di 210 ore
 
 ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
 -- | -- | -- | -- | :---: | --
