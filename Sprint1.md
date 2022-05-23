@@ -49,6 +49,18 @@ Number | Description | Test case data | Preconditions | Dependencies | Expected 
 
 # Sprint review
 
+Lo Sprint review è un momento importante alla fine dello sprint in quanto serve a informare il cliente su:
+- quanto è stato fatto
+- quanto non è stato fatto
+- cosa è stato aggiunto allo sprint
+- cosa è stato rimosso dallo sprint
+
+Il cliente è stato informato tramite l'ausilio di demo riguardo lo stato attuale dell'applicativo e ha fornito delle informazioni che hanno portato alla modifica di alcune interfacce grafiche per semplificare l'utilizzo del sistema.
+La durata del meeting è stata di circa un'ora.
+
 # Product backlog refinement
 
 # Sprint retrospective
+
+Nello Sprint retrospective il team si è incontrato per discutere del lavoro svolto durante lo sprint #1. Si è discusso riguardo le criticità rilevate durante il tempo di sviluppo ed è emerso che la strategia di branching utilizzata può essere migliorata. Chiaramente sono emersi anche molti aspetti positivi, ad esempio è stato osservato che la velocità del team è stata maggiore rispetto a quella previsto. 
+In conclusione, per lo sprint #2 il team ha deciso di utilizzare un'altra strategia di branching basando lo sviluppo sulle singole funzionalità.
