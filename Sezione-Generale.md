@@ -10,8 +10,8 @@ Riguardo la strategia di branching, inizialmente, abbiamo diviso equamente il la
 # Product Backlog
 
 Total velocity = 42 <br/>
-Approssimiamo a 5 ore ogni punto velocity  <br/>
-quindi un estimate time di 210 ore
+Approssimiamo a 3 ore ogni punto velocity  <br/>
+quindi un estimate time di 126 ore
 
 ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
 -- | -- | -- | -- | :---: | :---:
