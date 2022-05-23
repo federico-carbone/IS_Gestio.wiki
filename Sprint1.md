@@ -5,7 +5,15 @@ L'obbiettivo è sviluppare circa il 50% delle funzionalità previste ( log-in, l
 # Sprint planning
 I nostri meeting erano periodici. Ogni meeting era caraterizzato da lavoro singolo e consultazione di gruppo. Ogni mezz'ora c'era un cambio di lavoro: lavoro sul codice in autonomia e discussione di cosa si era fatto fino a quel momento e revisione del lavoro svolto. Se concordavamo nel risultato allora si procedeva secondo la tabella di marcia, altrimenti ci si fermava per risolvere il dubbio.
 Nei vari meeting si è deciso di comune accordo di cominciare dai task più importanti che costituiscono le parti fondamentali del sito. Tra le principali problematiche che abbiamo rilevato c'è l'utilizzo di nuove tecnologie con cui dovremmo prendere familiarità. 
+
 Il tempo stimato per ogni task è segnato nel [Product Backlog](https://github.com/fedebone00/IS_Gestio/wiki/Sezione-Generale#product-backlog).
+
+Di seguito un breve riassunto dei daily scrum:
+
+* meeting #1-#3:   divisone delle mansioni e scelta dei framework di backend e frontend
+* meeting #4-#6:   inizio dei lavori e scelta delle prime implementazioni
+* meeting #7-#10:  discussione dei problemi insorti e nuove scelte implementative
+* meeting #10-#14: riassunti generali e ultime modifiche
 
 Sprint duration: 09/05/2022 - 23/05/2022
 
