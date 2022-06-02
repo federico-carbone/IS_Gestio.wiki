@@ -29,4 +29,5 @@ Gli obiettivi specifici di questa iniziativa sono:
 
 The **sprint 1** is available [here](./Sprint1).
 
+The **sprint 2** is available [here](./Sprint2).
 
