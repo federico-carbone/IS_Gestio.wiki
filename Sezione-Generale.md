@@ -37,7 +37,7 @@ ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
 `20` | Visualizzazione menù del giorno | Come utente ho voglia di poter consultare il menù del giorno proposto dall’azienda di ristorazione |  Tramite la pagina principale il dipendente ha la possibilità di visionare il menù giornaliero del servizio esterno "mensa". Il menù è visionabile senza ulteriori azioni. | 23 |  2
 `21` | Prenotazione consumazione mensa | Come utente voglio poter prenotare la consumazione direttamente dal sistema GESTIO senza dover contattare personalmente il servizio mensa | Il dipendente ha la possiblità di prenotare il servizio mensa tramite il bottone apposito collocato nella pagina principale. Di default la prenotazione non c'è.  | 22 |  5
 `22` | Calendario Aziendale | Come Dipendente vorrei poter visualizzare un calendario aziendale in cui vedere i miei impegni legati all’ambito lavorativo |   | 12 |  
-`23` | Gestione informazioni personali Dipendente | Come Dipendente voglio poter richiedere la modifica dei miei dati personali inseriti sul sistema GESTIO |   | 21 |  
+`23` | Gestione informazioni personali Dipendente | Come Dipendente voglio poter visionare i miei dati personali inseriti sul sistema GESTIO |   | 21 |  
 
 
 # Definizione di "Done"
