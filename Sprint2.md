@@ -1,6 +1,22 @@
 
 # Goal
-L'obbiettivo è sviluppare la restante parte delle funzionalità previste (TODO----------------- VA DETTO CHE NON FACCIAMO DELLE COSE es. Cloud Aziendale)
+L'obiettivo del secondo sprint è stato quello di sviluppare la restante parte delle funzionalità previste in fase di progettazione,quali:
+* La modifica del profilo aziendale
+* Visualizza storico presenze (?)
+* Modifica annuncio inserito in bacheca
+* Bacheca aziendale
+* Modifica indirizzo email
+* Visualizza storico malattie (?)
+* Contatta colleghi (?)
+* Calendario aziendale (?)
+* Gestione informazioni personali dipendente
+
+* L'utente potrà: aggiungere e modificare un annuncio inserito in bacheca, Modificare il proprio indirizzo email
+* L'amministratore aziendale potrà: modificare il profilo aziendale, visualizzare lo storico presenze 
+
+
+
+(TODO----------------- VA DETTO CHE NON FACCIAMO DELLE COSE es. Cloud Aziendale)
 
 # Sprint planning
 I nostri meeting erano periodici. Ogni meeting era caratterizzato da lavoro singolo e consultazione di gruppo. Le interazioni tra i membri del team sono state frequenti per chiarire dubbi e problematiche riscontrate.
