@@ -21,7 +21,7 @@ L'obiettivo del secondo sprint è stato quello di sviluppare la restante parte d
 (TODO----------------- VA DETTO CHE NON FACCIAMO DELLE COSE es. Cloud Aziendale)
 
 # Sprint planning
-I nostri meeting erano periodici. Ogni meeting era caratterizzato da lavoro singolo e consultazione di gruppo. Le interazioni tra i membri del team sono state frequenti per chiarire dubbi e problematiche riscontrate.
+I nostri meeting erano giornalieri. Ogni daily scrum dava possibilità ad ogni membro del gruppo di condividere il suo stato del lavoro e riportare talora le difficoltà riscontrate. Le interazioni tra i membri del team sono state frequenti per chiarire dubbi.
 Come per lo sprint precedente si è deciso di iniziare sviluppando le funzionalità più significative dell'applicativo. Il problema relativo alle nuove tecnologie utilizzate è stato drasticamente ridotto se confrontato con quello rilevato nello Sprint #1 in seguito a una maggiore esperienza e familiarità. 
 
 Il tempo stimato per ogni task è segnato nel [Product Backlog](https://github.com/fedebone00/IS_Gestio/wiki/Sezione-Generale#product-backlog). TODO------------
