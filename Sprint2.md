@@ -11,6 +11,8 @@ L'obiettivo del secondo sprint è stato quello di sviluppare la restante parte d
 * Calendario aziendale (?)
 * Gestione informazioni personali dipendente
 
+(-----------------------scegliere sotto o sopra----------------------)
+
 * L'utente potrà: aggiungere e modificare un annuncio inserito in bacheca, Modificare il proprio indirizzo email
 * L'amministratore aziendale potrà: modificare il profilo aziendale, visualizzare lo storico presenze 
 
