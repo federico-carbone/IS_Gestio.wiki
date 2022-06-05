@@ -23,10 +23,10 @@ Il tempo stimato per ogni task è segnato nel [Product Backlog](https://github.c
 
 Di seguito un breve riassunto dei daily scrum (la programmazione è stata la medesima dello sprint precedente in quanto abbiamo trovato un buon equilibrio all'interno del gruppo):
 
-* meeting #1-#3:   divisone delle mansioni e scelta dei framework di backend e frontend
-* meeting #4-#6:   inizio dei lavori e scelta delle prime implementazioni
-* meeting #7-#10:  discussione dei problemi insorti e nuove scelte implementative
-* meeting #10-#14: riassunti generali e ultime modifiche
+* meeting #1-#2:   divisone delle mansioni e scelta dei framework di backend e frontend
+* meeting #3-#5:   inizio dei lavori e scelta delle prime implementazioni
+* meeting #6-#9:  discussione dei problemi insorti e nuove scelte implementative
+* meeting #10: riassunti generali e ultime modifiche
 
 Sprint duration: 24/05/2022 - 06/06/2022
 
