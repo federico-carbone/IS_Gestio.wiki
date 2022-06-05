@@ -30,11 +30,7 @@ Di seguito un breve riassunto dei daily scrum (la programmazione è stata simile
 
 Sprint duration: 24/05/2022 - 06/06/2022
 
-[Tabella Sprint Backlog](https://github.com/fedebone00/IS_Gestio/wiki/Sprint-Backlog) TODO-----------------------------------
-
-## Burn Down Chart
-
-![BurnDownChart](https://i.imgur.com/2n2mHRA.png) TODO-----------------------------------
+[Tabella Sprint Backlog con Burndown chart](https://github.com/fedebone00/IS_Gestio/wiki/Sprint-Backlog) TODO-----------------------------------
 
 
 # Test cases
