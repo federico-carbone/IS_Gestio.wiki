@@ -17,7 +17,7 @@ Dallo sprint sono state rimosse delle funzionalità come la gestione del cloud a
 
 # Sprint planning
 I nostri meeting erano giornalieri. Ogni daily scrum dava possibilità ad ogni membro del gruppo di condividere il suo stato del lavoro e riportare le difficoltà riscontrate. Le interazioni tra i membri del team sono state frequenti per chiarire dubbi.
-Come per lo sprint precedente si è deciso di iniziare sviluppando le funzionalità più significative dell'applicativo. Il problema relativo alle nuove tecnologie utilizzate è stato drasticamente ridotto se confrontato con quello rilevato nello Sprint #1 in seguito a una maggiore esperienza e familiarità. 
+Come per lo sprint precedente si è deciso di iniziare sviluppando le funzionalità più significative dell'applicativo. Il problema relativo alle nuove tecnologie utilizzate è stato leggermente ridotto se confrontato con quello rilevato nello Sprint #1 in seguito a una maggiore esperienza e familiarità. 
 
 Il tempo stimato per ogni task è segnato nel [Product Backlog](https://github.com/fedebone00/IS_Gestio/wiki/Sezione-Generale#product-backlog). TODO------------
 
