@@ -21,7 +21,7 @@ Come per lo sprint precedente si è deciso di iniziare sviluppando le funzionali
 
 Il tempo stimato per ogni task è segnato nel [Product Backlog](https://github.com/fedebone00/IS_Gestio/wiki/Sezione-Generale#product-backlog). TODO------------
 
-Di seguito un breve riassunto dei daily scrum (la programmazione è stata la medesima dello sprint precedente in quanto abbiamo trovato un buon equilibrio all'interno del gruppo):
+Di seguito un breve riassunto dei daily scrum (la programmazione è stata simile a quella dello sprint precedente in quanto abbiamo trovato un buon equilibrio all'interno del gruppo):
 
 * meeting #1-#2:   divisone delle mansioni e scelta dei framework di backend e frontend
 * meeting #3-#5:   inizio dei lavori e scelta delle prime implementazioni
