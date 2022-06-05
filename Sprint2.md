@@ -1,21 +1,22 @@
 
 # Goal
-L'obiettivo del secondo sprint è stato quello di sviluppare la restante parte delle funzionalità previste in fase di progettazione,quali:
+L'obiettivo del secondo sprint è stato quello di sviluppare la restante parte delle funzionalità previste in fase di progettazione, quali:
 * La modifica del profilo aziendale
-* Visualizza storico presenze
+* La visualizzazione dello storico presenze
 * Modifica annuncio inserito in bacheca (NO)
-* Bacheca aziendale
-* Modifica indirizzo email
-* Visualizza storico malattie
+* L'inserimento di un annuncio in bacheca
+* La visualizzazione della Bacheca aziendale
+* La possibilità di modificare l'indirizzo email dei dipendenti
+* La visualizzazione dello storico malattie
 * Contatta colleghi (NO)
 * Calendario aziendale (NO)
 * Gestione informazioni personali dipendente (NO)
 
+Dallo sprint sono state rimosse delle funzionalità come la gestione del cloud aziendale e la funzionalità di contatto dei colleghi. ----- TODO AGGIUNGERE
 
-(TODO----------------- VA DETTO CHE NON FACCIAMO DELLE COSE es. Cloud Aziendale)
 
 # Sprint planning
-I nostri meeting erano giornalieri. Ogni daily scrum dava possibilità ad ogni membro del gruppo di condividere il suo stato del lavoro e riportare talora le difficoltà riscontrate. Le interazioni tra i membri del team sono state frequenti per chiarire dubbi.
+I nostri meeting erano giornalieri. Ogni daily scrum dava possibilità ad ogni membro del gruppo di condividere il suo stato del lavoro e riportare le difficoltà riscontrate. Le interazioni tra i membri del team sono state frequenti per chiarire dubbi.
 Come per lo sprint precedente si è deciso di iniziare sviluppando le funzionalità più significative dell'applicativo. Il problema relativo alle nuove tecnologie utilizzate è stato drasticamente ridotto se confrontato con quello rilevato nello Sprint #1 in seguito a una maggiore esperienza e familiarità. 
 
 Il tempo stimato per ogni task è segnato nel [Product Backlog](https://github.com/fedebone00/IS_Gestio/wiki/Sezione-Generale#product-backlog). TODO------------
