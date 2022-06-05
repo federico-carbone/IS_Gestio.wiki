@@ -2,20 +2,14 @@
 # Goal
 L'obiettivo del secondo sprint è stato quello di sviluppare la restante parte delle funzionalità previste in fase di progettazione,quali:
 * La modifica del profilo aziendale
-* Visualizza storico presenze (?)
-* Modifica annuncio inserito in bacheca
+* Visualizza storico presenze
+* Modifica annuncio inserito in bacheca (NO)
 * Bacheca aziendale
 * Modifica indirizzo email
-* Visualizza storico malattie (?)
-* Contatta colleghi (?)
-* Calendario aziendale (?)
-* Gestione informazioni personali dipendente
-
-(-----------------------scegliere sotto o sopra----------------------)
-
-* L'utente potrà: aggiungere e modificare un annuncio inserito in bacheca, Modificare il proprio indirizzo email
-* L'amministratore aziendale potrà: modificare il profilo aziendale, visualizzare lo storico presenze 
-
+* Visualizza storico malattie
+* Contatta colleghi (NO)
+* Calendario aziendale (NO)
+* Gestione informazioni personali dipendente (NO)
 
 
 (TODO----------------- VA DETTO CHE NON FACCIAMO DELLE COSE es. Cloud Aziendale)
