@@ -8,13 +8,13 @@ L'obiettivo del secondo sprint è stato quello di sviluppare la restante parte d
 * La visualizzazione dello storico malattie
 * La possibilità di modificare l'indirizzo email dei dipendenti
 
-// Non gestite
-/* * Gestione informazioni personali dipendente (NO)
+
+* Gestione informazioni personali dipendente (NO)
 * Contatta colleghi (NO)
 * Calendario aziendale (NO)
 * Gestione informazioni personali dipendente (NO)
 * Modifica annuncio inserito in bacheca (NO)
-* Gestione cloud aziendale */
+* Gestione cloud aziendale
 
 
 # Sprint planning
