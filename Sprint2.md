@@ -30,7 +30,7 @@ Di seguito un breve riassunto dei daily scrum (la programmazione è stata simile
 * meeting #6-#9:  discussione dei problemi insorti e nuove scelte implementative
 * meeting #10: riassunti generali e ultime modifiche
 
-Sprint duration: 24/05/2022 - 06/06/2022
+Sprint duration: 24/05/2022 - 07/06/2022
 
 [Tabella Sprint Backlog con Burndown chart](https://docs.google.com/spreadsheets/d/1Ano80JgMZgc4vaahZpbIAnFiA151dpuC8Rne9KMdPC0/edit?usp=sharing)
 
