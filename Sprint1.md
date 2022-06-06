@@ -66,7 +66,7 @@ Number | Description | Test case data | Preconditions | Dependencies | Expected 
 23 | Utente ha prenotato il posto mensa ma decide di rinunciare | Invia una richiesta PATCH a /api/v1/prenotamensa/:id con il campo prenotazione cambiato | utente loggato |   | messaggio:success |   |  
 24 | Utente ha dimenticato le credenziali di accesso ma immette la email errata e non esistente | Invia una richiesta POST a /api/v1/recuperocredenziali con il campo email errato | Utente non ricorda la password |   | Nessun utente trovato con questa email |   |  
 25 | Utente ha dimenticato le credenziali di accesso, riceve la email di modifica password ma recupera il link troppo tardi (10 min) | Invia una richiesta POST /api/v1/recupercredenziali?t="TOKEN" ma il token ormai è scaduto | Utente ha provato a cliccare il link per cambiare la password |   | Errore: token scaduto |   |  
-26 | AA prova ad aggiungere un nuovo dipendente ma usando una email già esistente | Invia una richiesta POST a /api/v1/users con campi email e nuova password | Utente loggato e role AA. Email già esistente |   |   |   |  
+26 | AA prova ad aggiungere un nuovo dipendente ma usando una email già esistente | Invia una richiesta POST a /api/v1/users con campi email e nuova password | Utente loggato e role AA. Email già esistente |   | Errore: email esistente  |   |  
 
 
 
