@@ -12,7 +12,6 @@ In realtà il team si è reso conto che le seguenti funzionalità non sarà poss
 * Gestione informazioni personali dipendente
 * Contatta colleghi
 * Calendario aziendale
-* Gestione informazioni personali dipendente
 * Modifica annuncio inserito in bacheca
 * Gestione cloud aziendale
 
