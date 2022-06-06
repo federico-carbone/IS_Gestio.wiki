@@ -21,7 +21,7 @@ In realtà il team si è reso conto che le seguenti funzionalità non sarà poss
 I nostri meeting erano giornalieri. Ogni daily scrum dava possibilità ai membri del team di condividere lo stato del lavoro e riportare le difficoltà riscontrate. Le interazioni tra i membri del team sono state frequenti per chiarire eventuali dubbi.
 Come per lo sprint precedente si è deciso di iniziare sviluppando le funzionalità più significative dell'applicativo. Il problema relativo alle nuove tecnologie utilizzate è stato leggermente ridotto se confrontato con quello rilevato nello Sprint #1 in seguito a una maggiore esperienza e familiarità. 
 
-Il tempo stimato per ogni task è segnato nel [Product Backlog](https://github.com/fedebone00/IS_Gestio/wiki/Sezione-Generale#product-backlog). TODO------------
+Il tempo stimato per ogni task è segnato nel [Product Backlog](https://github.com/fedebone00/IS_Gestio/wiki/Sezione-Generale#product-backlog).
 
 Di seguito un breve riassunto dei daily scrum (la programmazione è stata simile a quella dello sprint precedente in quanto abbiamo trovato un buon equilibrio all'interno del gruppo):
 
