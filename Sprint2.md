@@ -14,7 +14,7 @@ L'obiettivo del secondo sprint è stato quello di sviluppare la restante parte d
 * Calendario aziendale (NO)
 * Gestione informazioni personali dipendente (NO)
 * Modifica annuncio inserito in bacheca (NO)
-* Gestione cloud aziendale
+* Gestione cloud aziendale (NO)
 
 
 # Sprint planning
