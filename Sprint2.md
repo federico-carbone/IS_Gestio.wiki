@@ -41,10 +41,7 @@ Sprint duration: 24/05/2022 - 06/06/2022
 
 Number | Description | Test case data | Preconditions | Dependencies | Expected result | Actual result | Notes
 -- | -- | -- | -- | -- | -- | -- | --
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
-
 27 | AA o DIP visualizzano le informazioni della bacheca | Invia una richiesta GET a /api/v1/bacheca | Utente loggato, role AA o DIP0/1. Schermata area personale |   | Lista i dati in bacheca |   |  
--- | -- | -- | -- | -- | -- | -- | --
 28 | AA aggiunge nuove informazioni in bacheca | Invia una richiesta POST a /api/v1/bacheca | Utente loggato e role AA. I campi sono riempiti a dovere |   | Messaggio:Succesfully inserted announcement |   |  
 29 | AA aggiunge nuove informazioni a bacheca ma dimenticando alcuni campi essenziali | Invia una richiesta POST a /api/v1/bacheca | Utente loggato e role AA. I campi NON sono riempiti a dovere/dimenticati |   | Messaggio:Errore |   |  
 30 | AA modifica le informazioni di un annuncio già esistente in bacheca | Invia una richeista PATCH a /api/v1/bacheca/:id | Utente loggato e role AA. L'id deve appartenere ad un annucio esistene |   | Mesaggio:Successo |   |  
