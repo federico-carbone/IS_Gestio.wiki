@@ -35,7 +35,7 @@ Sprint duration: 24/05/2022 - 07/06/2022
 [Tabella Sprint Backlog con Burndown chart](https://docs.google.com/spreadsheets/d/1Ano80JgMZgc4vaahZpbIAnFiA151dpuC8Rne9KMdPC0/edit?usp=sharing)
 
 
-# Test cases
+# Test cases (Sprint #2)
 
 [Link a Google Spreadsheet](https://docs.google.com/spreadsheets/d/1-qxZWnlyzTibLQxTnWPV0VYEotBFqA31OYwoX2Vb8z4/edit?usp=sharing) 
 
