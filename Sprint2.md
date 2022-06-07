@@ -71,7 +71,7 @@ Abbiamo modificato alcune user story in modo da garantire al nostro utente funzi
 # Sprint retrospective
 
 Nello Sprint retrospective il team si è incontrato per discutere del lavoro svolto durante lo sprint #2. Si è discusso riguardo le criticità rilevate nello sviluppo e si è osservato come la nuova strategia di branching (per funzionalità) abbia migliorato drasticamente il modo di lavorare del team.
-In linea con quanto dichiarato negli obiettivi per questo sprint, il team non ha concluso lo sviluppo di tutta l'applicazione a causa del poco tempo a disposizione.  
+In linea con quanto dichiarato negli obiettivi per questo sprint, il gruppo non ha concluso lo sviluppo di tutta l'applicazione a causa del poco tempo a disposizione.  
 
 
 
