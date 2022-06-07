@@ -72,3 +72,5 @@ Abbiamo modificato alcune user story in modo da garantire al nostro utente funzi
 
 Nello Sprint retrospective il team si è incontrato per discutere del lavoro svolto durante lo sprint #1. Si è discusso riguardo le criticità rilevate durante il tempo di sviluppo ed è emerso che la strategia di branching utilizzata può essere migliorata. Chiaramente sono emersi anche molti aspetti positivi, ad esempio è stato osservato che la velocità del team è stata maggiore rispetto a quella previsto. 
 In conclusione, per lo sprint #2 il team ha deciso di utilizzare un'altra strategia di branching basando lo sviluppo sulle singole funzionalità. TODO ----------
+
+# Diagramma infrastrutturale del deploy finale -----TODO
