@@ -74,6 +74,9 @@ Nello Sprint retrospective il team si è incontrato per discutere del lavoro svo
 In conclusione, per lo sprint #2 il team ha deciso di utilizzare un'altra strategia di branching basando lo sviluppo sulle singole funzionalità. TODO ----------
 
 # Diagramma infrastrutturale del deploy finale -----TODO
+* sviluppo CI/CD
+* Diagramma infrastrutturale
+
 
 # Conclusioni
 Alla fine non tutta l'applicazione è stata implemantata, le API sono state documentate utilizzando apiary, è stato fatto il deploy del sistema su Heroku per quanto riguarda il backend, e su Netlify (?) per quanto concerne il frontend. 
