@@ -66,7 +66,7 @@ Come fatto per lo Sprint #1, il cliente è stato informato tramite l'ausilio di 
 La durata del meeting è stata di circa un'ora.
 
 # Product backlog refinement
-Abbiamo modificato alcune user story in modo da garantire al nostro utente funzionalità migliorate anche se non inserite nei backlog precedenti, un esempio è la modifica della pagina di modifica dei dati aziendali riprogettata similmente a quanto visto in precedenza per la pagina di rimozione dipendenti.
+Abbiamo modificato alcune user story in modo da garantire al nostro utente funzionalità migliorate anche se non inserite nei backlog precedenti, un esempio è la modifica della pagina di modifica dei dati aziendali riprogettata similmente a quanto visto in precedenza (nella sezione "Sprint review") per la pagina di rimozione dipendenti.
 
 # Sprint retrospective
 
