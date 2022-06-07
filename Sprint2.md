@@ -8,7 +8,7 @@ L'obiettivo del secondo sprint è stato quello di sviluppare la restante parte d
 * La visualizzazione dello storico malattie
 * La possibilità di modificare l'indirizzo email dei dipendenti
 
-In realtà il team si è reso conto che le seguenti funzionalità non sarà possibile implementarle in questo secondo sprint a causa di tempistiche e difficoltà implementative con i framework scelti: 
+In realtà il team si è reso conto che le seguenti funzionalità, lato frontend, non sarà possibile implementarle durante questo secondo sprint a causa di tempistiche e difficoltà implementative con il framework scelto: 
 * Gestione informazioni personali dipendente
 * Contatta colleghi
 * Calendario aziendale
@@ -70,8 +70,11 @@ Abbiamo modificato alcune user story in modo da garantire al nostro utente funzi
 
 # Sprint retrospective
 
-Nello Sprint retrospective il team si è incontrato per discutere del lavoro svolto durante lo sprint #1. Si è discusso riguardo le criticità rilevate durante il tempo di sviluppo ed è emerso che la strategia di branching utilizzata può essere migliorata. Chiaramente sono emersi anche molti aspetti positivi, ad esempio è stato osservato che la velocità del team è stata maggiore rispetto a quella previsto. 
-In conclusione, per lo sprint #2 il team ha deciso di utilizzare un'altra strategia di branching basando lo sviluppo sulle singole funzionalità. TODO ----------
+Nello Sprint retrospective il team si è incontrato per discutere del lavoro svolto durante lo sprint #2. Si è discusso riguardo le criticità rilevate nello sviluppo e si è osservato come la nuova strategia di branching (per funzionalità) abbia migliorato drasticamente il modo di lavorare del team.
+In linea con quanto dichiarato negli obiettivi per questo sprint, il team non ha concluso lo sviluppo di tutta l'applicazione a causa del poco tempo a disposizione.  
+
+
+
 
 # Diagramma infrastrutturale del deploy finale -----TODO
 * sviluppo CI/CD
