@@ -76,9 +76,9 @@ In linea con quanto dichiarato negli obiettivi per questo sprint, il gruppo non 
 
 
 # Diagramma infrastrutturale del deploy finale
-**heroku** è stato utilizzato per il deploy del backend, collegandolo al branch `backend`. Ogni deploy è preceduto dall'esecuzione dei test, svolti da travis
-E' stato utilizzato Travis CI per l'esecuzione dei test scritti tramite jest. Ogni push sul branch `backend` provoca l'esecuzione dei test da parte di Travis
-netlify: è stato collegato al branch `frontend` per eseguirne il deploy. ogni push su questo brach provoca il deploy da parte di Netlify.
+**Heroku** è stato utilizzato per il deploy del backend, collegandolo al branch `backend`. Ogni deploy è preceduto dall'esecuzione dei test, svolti da **Travis**.
+E' stato utilizzato **Travis CI** per l'esecuzione dei test scritti tramite Jest. Ogni push sul branch `backend` provoca l'esecuzione dei test da parte di Travis
+**Netlify**: è stato collegato al branch `frontend` per eseguirne il deploy. Ogni push su questo brach provoca il deploy da parte di Netlify.
 
 ![image](https://user-images.githubusercontent.com/95409469/169827521-1674cbc2-cd0e-4614-9f4a-f747dbad41c9.png)
 
