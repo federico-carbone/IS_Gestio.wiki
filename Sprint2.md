@@ -81,8 +81,6 @@ In linea con quanto dichiarato negli obiettivi per questo sprint, il gruppo non 
 E' stato utilizzato Travis CI per l'esecuzione dei test scritti tramite jest. Ogni push sul branch `backend` provoca l'esecuzione dei test da parte di Travis
 netlify: è stato collegato al branch `frontend` per eseguirne il deploy. ogni push su questo brach provoca il deploy da parte di Netlify.
 
-* Diagramma infrastrutturale
-
 
 # Conclusioni
 Alla fine non tutta l'applicazione è stata implemantata, le API sono state documentate utilizzando apiary, è stato fatto il deploy del sistema su Heroku per quanto riguarda il backend, e su Netlify (?) per quanto concerne il frontend. 
