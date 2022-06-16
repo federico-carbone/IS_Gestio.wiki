@@ -82,6 +82,6 @@ E' stato utilizzato **Travis CI** per l'esecuzione dei test scritti tramite Jest
 ![Infrastruttura "Gestio"](https://i.imgur.com/764ayZa.jpeg)
 
 # Conclusioni
-Alla fine non tutta l'applicazione è stata implemantata, le API sono state documentate utilizzando apiary, è stato fatto il deploy del sistema su Heroku per quanto riguarda il backend, e su Netlify (?) per quanto concerne il frontend. 
+Alla fine non tutta l'applicazione è stata implemantata, le API sono state documentate utilizzando apiary, è stato fatto il deploy del sistema su Heroku per quanto riguarda il backend, e su Netlify per quanto concerne il frontend. 
 La parte di testing ha richiesto più tempo di quanto previsto, in quanto le API hanno subito delle piccole modifiche.
 Lato frontend il sistema non è totalemente completo, mentre lato backend si, abbiamo preferito implementare prima un backend solido e successivamente concentrarci sulla parte di interazione con l'utente.
